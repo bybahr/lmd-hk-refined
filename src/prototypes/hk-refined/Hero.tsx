@@ -52,7 +52,7 @@ export function Hero({ lang }: { lang: Lang }) {
         <div className="ps-5 pe-5 pt-6 pb-7 md:ps-10 md:pe-10 lg:pe-12 lg:pt-9 lg:pb-9 xl:ps-[max(56px,calc((100vw-1360px)/2+56px))]">
           <div key={i} className="hkr-fadeup">
             <p className="text-[13px] text-[var(--mute)]">{s.place[lang]}</p>
-            <h1 className="hkr-display mt-2.5 text-[22px] uppercase sm:text-[26px] lg:text-[30px]">{s.title[lang]}</h1>
+            <h1 className="hkr-display mt-2.5 text-[20px] uppercase sm:text-[24px] lg:text-[26px]">{s.title[lang]}</h1>
             <p className="mt-3 text-[14.5px] text-[var(--mute)]" dir="auto">{s.spec[lang]}</p>
           </div>
 

@@ -174,7 +174,7 @@ export function FeaturedCases({ lang }: { lang: Lang }) {
               style={{ transitionDelay: `${k * 100}ms` }}
             >
               <div className="overflow-hidden rounded-[4px]">
-                <img src={c.img} alt="" className={`w-full object-cover ${k === 0 ? 'aspect-[4/3]' : 'aspect-[4/5]'}`} />
+                <img src={c.img} alt="" className={`w-full object-cover ${k === 0 ? 'aspect-[4/3]' : 'aspect-[6/5]'}`} />
               </div>
               <p className="mt-5 text-[13px] text-[var(--mute)]">{c.tag[lang]}</p>
               <h3 className="mt-1.5 max-w-[520px] text-[20px] font-semibold leading-snug group-hover:text-[var(--red)] lg:text-[23px]">{c.title[lang]}</h3>
@@ -284,7 +284,7 @@ export function CaseGrid({ lang }: { lang: Lang }) {
             return (
               <li key={c.img + c.title.en} className={`hkr-fadeup ${big ? 'lg:col-span-2 lg:row-span-2' : ''}`} style={{ animationDelay: `${Math.min(k, 8) * 50}ms` }}>
                 <a href="#" className="hkr-zoom group flex h-full flex-col">
-                  <div className={`overflow-hidden rounded-[4px] ${big ? 'lg:flex-1' : ''}`}>
+                  <div className={`overflow-hidden rounded-[4px] ${big ? 'lg:min-h-0 lg:flex-1' : ''}`}>
                     <img src={c.img} alt="" loading="lazy" className={`aspect-[4/3] w-full object-cover ${big ? 'lg:aspect-auto lg:h-full' : ''}`} />
                   </div>
                   <p className="mt-4 text-[13px] text-[var(--mute)]">
